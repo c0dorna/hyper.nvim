@@ -19,14 +19,14 @@ Install via your favorite plugin manager, for example [lazy](https://github.com/
 
 ```lua
 -- init.lua or plugins/hyper.lua
-  'paulo-granthon/hyper.nvim',
+  'c0dorna/hyper.nvim',
 ```
 
 Or [packer](https://github.com/wbthomason/packer.nvim):
 
 ```lua
 -- init.lua
-use('paulo-granthon/hyper.nvim')
+use('c0dorna/hyper.nvim')
 ```
 
 ## Enable hyper.nvim
@@ -37,7 +37,7 @@ If you use Lazy, you can do it by declaring the plugin dependency like this:
 ```lua
 -- init.lua or plugins/hyper.lua
   {
-    'paulo-granthon/hyper.nvim',
+    'c0dorna/hyper.nvim',
     config = function()
       require('hyper').load()
     end
@@ -92,4 +92,4 @@ _You can see this configuration in my [neovim](http://github.com/paulo-granthon/
 
 ## License
 
-This project is licensed under the [MIT License](https://github.com/paulo-granthon/hyper.nvim/blob/main/LICENSE).
+This project is licensed under the [MIT License](https://github.com/c0dorna/hyper.nvim/blob/main/LICENSE).
