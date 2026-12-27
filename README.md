@@ -1,4 +1,4 @@
-# hyper.nvim
+# <img src=".github/assets/hyper.png" height="120" align="center" alt=""> Hyper
 
 A [Lua](https://www.lua.org/) port of the [Hyper.vim](https://github.com/jdsimcoe/hyper.vim)
 theme for [Neovim](https://neovim.io/) with a few opinionated changes.
@@ -12,6 +12,20 @@ theme for [Neovim](https://neovim.io/) with a few opinionated changes.
   <img alt="Hyper terminal" src="./docs/hyper-terminal.png" align="center" />
   </details>
 </h4>
+
+## Screenshots
+
+Lua, with two windows open:
+
+![Two Lua buffers side by side in Hyper](./.github/assets/lua.png)
+
+C, highlighted by treesitter:
+
+![A C buffer in Hyper](./.github/assets/c.png)
+
+Search matches and a visual selection:
+
+![Search matches in yellow on magenta above a visual selection](./.github/assets/search.png)
 
 ## Installation and usage
 
