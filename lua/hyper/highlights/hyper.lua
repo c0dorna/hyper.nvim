@@ -69,7 +69,7 @@ return {
   GitSignsAdd = { bg = 'GREEN' },
   GitSignsRemoved = { bg = 'RED' },
   GitSignsChange = { bg = 'BLUE' },
-  DiffChange = { bg = 'BLUE' },
+  DiffChange = { bg = 'dark_blue' },
 
   DiffAdded = { fg = 'GREEN' },
   DiffRemoved = { fg = 'RED' },

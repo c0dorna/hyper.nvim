@@ -7,6 +7,7 @@ local base = {
   green = '#33ff00',
   yellow = '#ffff00',
   blue = '#0066ff',
+  dark_blue = '#001a40',
   magenta = '#cc00ff',
   light_gray = '#808080',
   gray = '#666666',
