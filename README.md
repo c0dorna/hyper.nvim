@@ -102,7 +102,7 @@ Coupled with [Picom](https://github.com/yshui/picom)'s `blur-background` options
 
 ![Hyper.nvim example transparent](./docs/example-transparent.png)
 
-_You can see this configuration in my [neovim](http://github.com/paulo-granthon/nvim/blob/main/plugin/colors.lua#L28-L38) dotfiles._
+_This example configuration comes from these [neovim](http://github.com/paulo-granthon/nvim/blob/main/plugin/colors.lua#L28-L38) dotfiles._
 
 ## License
 
